@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #09090b;
+  --bg-panel: #111216;
+  --bg-card: #16181f;
+  --accent-violet: #8b5cf6;
+  --accent-teal: #14b8a6;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: #f4f4f5;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+.studio-grid-bg {
+  background-color: #09090b;
+  background-image:
+    radial-gradient(circle at 18% 0%, rgba(139, 92, 246, 0.09), transparent 42%),
+    radial-gradient(circle at 86% 12%, rgba(20, 184, 166, 0.08), transparent 38%),
+    radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 22px 22px;
+}
+
+input[type='range'].studio-range {
+  -webkit-appearance: none;
+  appearance: none;
+  background: rgba(255, 255, 255, 0.1);
+  height: 5px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type='range'].studio-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #14b8a6;
+  border: 2px solid #09090b;
+  box-shadow: 0 0 0 2px rgba(20, 184, 166, 0.35);
+  cursor: pointer;
+}
+
+input[type='range'].studio-range-violet::-webkit-slider-thumb {
+  background: #8b5cf6;
+  box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.35);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #27272a #09090b;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

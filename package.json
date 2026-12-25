@@ -1,0 +1,30 @@
+{
+  "name": "dervis-ses",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Derviş Ses — %100 tarayıcı içi, sunucusuz ses çıkarıcı, dalga formu kesici, ses yükseltici ve zil sesi stüdyosu",
+  "scripts": {
+    "dev": "vite --port 5113",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5113",
+    "test": "node --experimental-strip-types src/utils/audioDsp.test.ts"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.2.5",
+    "@fontsource/plus-jakarta-sans": "^5.2.5",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.8",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "@vitejs/plugin-react": "^4.5.0",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}
